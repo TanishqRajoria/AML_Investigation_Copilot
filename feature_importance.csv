@@ -1,0 +1,16 @@
+feature,importance
+Payment_Format,0.59537846
+From_Bank,0.10715586
+cross_currency,0.08664669
+Amount_Received,0.032562006
+day,0.029767813
+amount_diff,0.026065214
+cross_bank,0.02354627
+Amount_Paid,0.022350287
+Payment_Currency,0.019002521
+weekday,0.015463783
+Receiving_Currency,0.014358881
+is_weekend,0.008645944
+high_value,0.0074862926
+hour,0.0069728717
+To_Bank,0.004597039
